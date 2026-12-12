@@ -30,13 +30,13 @@ next:
 
 ## What is Unity?
 
-If you have thought about making a game, you have probably heard of **Unity**. But if you are completely new to development, it may not be clear what it does or how the pieces fit together.
+If you’ve looked into making games, you’ve probably come across **Unity**. You might even recognize the logo from the opening screen of a game you’ve played.
 
 ![What is Unity? — illustration](/assets/img/unity/0_0.png)
 
 *An example of a Unity game’s startup screen. Its appearance depends on the version and project settings.*
 
-Unity is a **game engine**: software that provides many of the building blocks needed to create a game, such as:
+Unity is a **game engine**. It handles many of the jobs that come up in game development.
 
 - Rendering 3D objects
 - Calculating physical collisions
@@ -44,17 +44,15 @@ Unity is a **game engine**: software that provides many of the building blocks n
 - Producing sound
 - Building a playable application
 
-An engine saves us from implementing every one of these systems from scratch.
+For example, if you want to drop a ball onto the floor, you can let the engine work out when the two collide.
 
 ### Why choose Unity?
 
-Other engines include Godot, Unreal Engine, and GameMaker. Unity is one accessible option because it supports both 2D and 3D development, targets platforms such as mobile, PC, and consoles, and has a large collection of learning resources and tutorials.
-
-Games made with Unity include Pokémon GO, Genshin Impact, Hollow Knight, and Among Us. Its uses span different genres and project sizes.
+There are plenty of engines to choose from, including Godot, Unreal Engine, and GameMaker. One reason I like Unity for beginners is that there are plenty of tutorials to turn to when you get stuck. You can make 2D and 3D games for mobile devices, PCs, and consoles. Pokémon GO, Genshin Impact, Hollow Knight, and Among Us were all made with Unity.
 
 ## Installing Unity
 
-Once you have decided to try Unity, start by installing its management application.
+We’ll install Unity Hub first, then use it to install the editor.
 
 ### 1. Install Unity Hub
 
@@ -76,13 +74,13 @@ Launch Hub after installation. Choose **Sign in** if you already have an account
 
 ![2. Create a Unity account — illustration](/assets/img/unity/0_5.png)
 
-Register with an email address or a supported external account. The **Full name** field is part of the account information form.
+Sign up with an email address or use your Google account.
 
 ![2. Create a Unity account — illustration](/assets/img/unity/0_6.png)
 
 ![2. Create a Unity account — illustration](/assets/img/unity/0_7.png)
 
-Complete email verification using the message sent to your address.
+Open the email from Unity and follow the verification link.
 
 ![2. Create a Unity account — illustration](/assets/img/unity/0_8.png)
 
@@ -98,7 +96,7 @@ The **Unity Editor** is where you actually build the game. In Hub, open **Instal
 
 ![3. Install the Unity Editor — illustration](/assets/img/unity/0_10.png)
 
-For a new project, an available supported **LTS (Long Term Support)** release is a reasonable starting point. When following a course or opening an existing project, first check which editor version it expects.
+For a new project, a supported **LTS (Long Term Support)** release is a good starting point. If you’re following a course or opening an existing project, check which editor version it uses first.
 
 1. Choose an editor version.
 2. Select the modules you need. Prepare a C# development environment, and add the relevant Build Support modules if you intend to target platforms such as Android. Modules can also be added later.

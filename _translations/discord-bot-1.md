@@ -32,7 +32,7 @@ next:
 
 ## Creating a bot
 
-Before adding features, we need a bot to put them in. Follow these steps to create one.
+Let’s register the bot with Discord and invite it to a test server.
 
 ### 1. Create an application
 
@@ -72,7 +72,7 @@ Now the bot needs a place to run alongside users.
 
 ### 2. Create a test guild
 
-The API calls what Discord users usually call a server a **guild**. This distinguishes a community from the infrastructure that runs Discord itself. In our code, `guild` will refer to one of these communities.
+In the Discord API, a **guild** is what most people call a server. When you see `guild` in the code, think of the server where you chat with your friends.
 
 > This series uses **guild** when discussing a Discord community through the API.
 {: .prompt-info}

@@ -31,7 +31,7 @@ next:
 
 ## Application commands
 
-**Application commands** are Discord’s native ways to invoke app functionality through its interface. This entry covers slash, message, and user commands.
+If you’ve ever typed `/` in Discord to give a bot a command, you’ve already used an **application command**. Let’s build three kinds of commands you can run from the chat box or a context menu.
 
 > See Discord’s [application-command guide](https://discord.com/developers/docs/tutorials/upgrading-to-application-commands) for further details.
 {: .prompt-info}

@@ -50,7 +50,7 @@ Import `commands` separately from `discord`. When creating a bot, specify `comma
 > You can pass several prefixes, such as `('!', '?')`. An empty prefix allows a registered command name to be used without a prefix.
 {: .prompt-info}
 
-A `Command` represents a function invoked through a command. Adding the `@bot.command` decorator registers an asynchronous function. When the name following the prefix matches the decorator’s `name`, that command runs. Here is the previous message handler, followed by its command-based equivalent.
+Decorate an asynchronous function with `@bot.command` to register it as a command. I’ve switched the prefix back to `$` below so we can compare the new version with the message handler from the last post.
 
 ```python
 # bot.py 
@@ -105,7 +105,7 @@ async def hello(ctx):
 bot.run(TOKEN)
 ```
 
-Both examples respond in the same way. The second uses a command instead of defining an `on_message()` handler. With `name='hello'`, the prefix and name combine into `$hello`.
+In both examples, typing `$hello` gets a reply. With `name='hello'` in the decorator, we no longer have to check the message ourselves in `on_message()`.
 
 > `ctx` contains the [invocation context](https://discordpy.readthedocs.io/en/latest/ext/commands/commands.html#invocation-context), including who invoked the command and which channel it came from.
 {: .prompt-info}

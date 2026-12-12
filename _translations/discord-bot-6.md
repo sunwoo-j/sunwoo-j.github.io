@@ -32,9 +32,7 @@ next:
 
 ## Cogs and modularity
 
-A **Cog** groups commands and event listeners in a class. An **extension** is a Python module loaded through a `setup()` entry point; that module can register a Cog. They are related concepts, but they are not interchangeable.
-
-Everything is currently mixed into `bot.py`. Grouping related features makes the code easier to manage before it grows into a tangled collection of unrelated functions.
+The welcome message, buttons, and menu commands are all in `bot.py`. A **Cog** lets us group related commands and event listeners in a class. We’ll move that class to a separate file and register it with the bot in `setup()`. A Python module the bot loads through `setup()` is called an **extension**.
 
 > The official [Cog guide](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html) provides more examples.
 {: .prompt-info}
@@ -331,7 +329,7 @@ For this test, I created `cogs/new.py` with a `New` Cog.
 
 Running `$load new` loads its commands without restarting the bot.
 
-The code is now modular, and the bot can keep running during development. Before adding more content, there is one more foundation to build: persistent storage with SQLite.
+I can now update features without restarting the bot. Next time, we’ll use SQLite to make sure players’ data survives a restart, too.
 
 ## Appendix
 

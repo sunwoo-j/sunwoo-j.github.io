@@ -23,7 +23,7 @@ translation_url: /en/posts/discord-bot-2/
 
 ## Bot과 확장 라이브러리
 
-[`Bot`](https://discordpy.readthedocs.io/en/stable/ext/commands/api.html?#bot)은 앞서 본 `Client`의 기능들을 상속받는 일종의 subclass이다. `Client`만 활용해서 봇을 개발할 수도 있겠지만, `Client`는 이벤트를 일일이 지정해 줘야 하는 번거로움이 있다. 이와 같은 단점들을 보완하기 위해 `discord.py`는 확장 라이브러리인 `discord.ext`(extension)를 포함하고 있다. 이 라이브러리에 `Bot`이 포함되어 있는데, 편리성을 위해 만들어진 만큼 비교적 간편하게 명령어를 추가할 수 있다. 
+지난 글에서는 `on_message()`에서 메시지가 `$hello`로 시작하는지 확인했다. 명령어가 늘 때마다 이런 조건문을 하나씩 추가하려면 꽤나 번거롭겠다. 이번에는 `Client`를 상속한 [`Bot`](https://discordpy.readthedocs.io/en/stable/ext/commands/api.html?#bot)을 써서 명령어를 등록해 보자.
 
 ### 1. Bot으로 명령어 추가하기
 
@@ -37,12 +37,12 @@ intents.message_content = True
 bot = commands.Bot(command_prefix='!', intents=intents) # 명령어 인식 기호
 ```
 
-`Bot`은 확장 라이브러리에 들어있기 때문에 `import discord`와 별개로 라이브러리를 추가해 주어야 한다. 그리고 `Bot`을 초기화할 때는 `command_prefix`를 지정해야 하는데, 메시지가 여기서 **지정된 string으로 시작**해야 명령어로 인식된다. 이 경우에는 `'!'`로 설정되었으므로 느낌표 뒤의 이름이 등록된 명령어와 일치하면 해당 명령어가 실행된다.
+`discord`와 별도로 `discord.ext`에서 `commands`를 불러온다. `Bot`을 만들 때 지정하는 `command_prefix`는 명령어 앞에 붙일 문자열이다. 여기서는 `!`로 정했으니 `hello`라는 명령어를 등록하면 `!hello`로 호출할 수 있다.
 
-> `command_prefix`를 여러 개 지정하고 싶다면 `('!', '?')`처럼 지정할 수 있다. 빈 string을 지정할 수도 있는데, 이 경우에는 접두사 없이 등록된 명령어 이름으로 호출할 수 있다.
+> `command_prefix`에 `('!', '?')`처럼 접두사를 여러 개 지정해도 된다. 빈 문자열을 넣으면 접두사 없이 명령어 이름만으로 호출할 수 있다.
 {: .prompt-info}
 
-`Command`는 명령어로 발동시키는 함수를 나타내는 class다. 일반 함수 앞에 `@bot.command` decorator를 붙이면 `Command` 객체가 되는데, `command_prefix` 뒤에 붙은 명령어가 decorator에서 정한 `name`과 일치한다면 `Command`가 발동한다. 예시로 이전에 쓴 코드를 `@bot.command`를 활용해 바꿔 보겠다. 
+비동기 함수에 `@bot.command` 데코레이터를 붙이면 명령어로 등록된다. 지난 글의 코드와 비교하기 쉽도록 아래 예제에서는 접두사를 다시 `$`로 바꿨다.
 
 ```python
 # bot.py 
@@ -97,7 +97,7 @@ async def hello(ctx):
 bot.run(TOKEN)
 ```
 
-두 코드 모두 동일하게 작동한다. 자세히 들여다보면 `on_message()` 대신에 `Command`를 활용한 것을 볼 수 있다. `Client`를 사용할 때는 텍스트로 함수를 호출하기 위해서 `on_message()`라는 이벤트를 특정해 줘야 했지만, `Command`를 활용하면 이벤트를 따로 설정할 필요 없이 메시지에서 바로 명령어가 인식되는 모습이다. Decorator에서 `name='hello'`로 argument를 지정했기 때문에 `command_prefix`와 `name`이 합쳐진 `$hello`를 입력하면 설정된 함수가 호출된다. 
+두 경우 모두 `$hello`라고 입력하면 봇이 답한다. 두 번째 코드에서는 `name='hello'`로 명령어 이름을 지정해 뒀으니 `on_message()`에서 메시지 내용을 일일이 검사할 필요가 없다.
 
 > **`ctx`**는 명령어를 실행한 사람이 누군지와 어떤 채널에서 입력됐는지 등의 [**Context 정보**](https://discordpy.readthedocs.io/en/latest/ext/commands/commands.html#invocation-context)를 담고 있다.
 {: .prompt-info}
@@ -158,7 +158,7 @@ async def multiply_error(ctx, error):
 
 정상적으로 정수가 주어졌을 때와 그렇지 않아 exception이 발생했을 때 각각 다른 응답을 하는 것을 볼 수 있다. 
 
-이외에도 parameter마다 설명을 추가하거나 생성된 리스트에서 변수를 정하는 식으로 오류를 원천 차단하는 방법이 있지만 다음에 다른 명령어 시스템을 다룰 때 정리해 보겠다.
+선택지 중 하나를 고르게 하면 입력 실수도 줄일 수 있다. 이 방법은 나중에 슬래시 명령어를 다룰 때 써 보자.
 
 ## 부록
 

@@ -9,7 +9,7 @@ tags:
 - ui
 - interaction
 - design
-description: An introduction to UI, UX, and human-centered interface decisions.
+description: What’s the difference between UI and UX? Consider what it takes to use a healing potion in a game.
 reviewed_at: 2026-11-06
 lang: en
 layout: lily-post
@@ -31,46 +31,32 @@ next:
 
 ## What are UI and UX?
 
-**UI (User Interface)** means the concrete points where a person interacts with a system. Buttons, menus, HUDs, icons, and layouts are examples; interfaces can also include voice or haptic interaction.
+You’re down to your last few hit points. You open your inventory, switch to the consumables tab, find the red bottle, and double-click. Too late. Your character is dead, with twenty healing potions still in the bag.
 
-**UX (User Experience)** means the overall experience formed through those interactions and beyond. Ease of control, clarity of information, flow, and immersion all influence it. Performance, content, and the context of use matter alongside the interface.
+The inventory menu, the tabs, and the potion icon are all part of the **user interface (UI)**. The interface is how you give a system instructions and get feedback. Voice commands and controller vibrations count, too.
 
-The terms often appear together. UI is closer to the form of the interaction, while UX concerns the broader structure and quality of the experience.
+The **user experience (UX)** covers everything you go through when you use that system. How hard was it to find the potion? Did you manage to drink it in time? How unfair did that death feel? Even with the same inventory layout, the answers can depend on how quickly the menu opens and whether it pauses the game.
 
-| Aspect | UI | UX |
+| Question | UI (User Interface) | UX (User Experience) |
 | --- | --- | --- |
-| Meaning | Interface elements a person perceives and operates | The flow and quality of the overall experience |
-| Scope | Buttons, menus, HUDs, icons, layouts, typography | Reaching goals, understanding, navigation, decisions, satisfaction, trust, immersion |
-| Typical questions | Where should it go? Which size or color is readable? | Why do people get lost here? Where does the flow break? |
-| Evaluation | Readability, consistency, accessibility, ease of control | Efficiency, learning effort, errors, stress, overall satisfaction |
-| Failure | Accidental clicks, invisible controls, hard-to-find elements | Fatigue, confusion, abandonment, reduced immersion |
-| Improvements | Adjust layout, contrast, spacing, size, and components | Simplify paths, stage choices, improve feedback, restructure information |
-| Relationship | A means of shaping UX | A broader concept that includes UI |
-| One-line question | How should we build the interface? | What experience should the person have? |
+| What are we looking at? | Menus, icons, hotkeys, sound effects | Everything from noticing low health to finding and drinking a potion |
+| What might we ask? | Where should the potion icon go? | Why do players die with potions left in their bags? |
+| What could go wrong? | The potion count is too small to read. | Players start fights without realizing they’re out of potions. |
+| What could we change? | Make the number larger. | Warn players before a fight if they’re low on potions. |
 
 ## Why think about UI/UX separately?
 
-Working functionality does not automatically mean convenient use.
+Suppose opening your inventory pauses the game. Even if you’re carrying dozens of consumables, you have plenty of time to find a potion. Still, going through the same menus every time you’re low on health gets old.
 
-- A button can exist without being easy to press.
-- A menu can be organized without making things easy to find.
-- A screen can contain plenty of information without making it easy to understand.
+What if the fight keeps going? Now you have to keep an eye on the enemy while you look for the potion. Good luck doing that if the inventory window opens right over them.
 
-The difference is not just aesthetic. It relates to **how people perceive information and make decisions**.
+Letting players assign a potion to a hotkey saves them a trip through the inventory. That raises a couple more questions. Where should we show how many potions are left? How will players know that pressing the key worked?
 
-Our capacity to process information at once is limited. More choices, or choices that are difficult to distinguish, can increase decision time. An unfamiliar structure can take longer to understand. Interface design should account for these characteristics.
-
-UI/UX has a particularly direct effect in interaction-heavy situations:
-
-- When decisions must be made quickly
-- When input is repeated frequently
-- When several pieces of information must be read together
-
-Button size and placement, information hierarchy, and feedback timing can substantially affect the experience in these contexts. An interface is therefore more than a visual layer: it is a structure that guides behavior.
+That’s a lot to consider for a single potion. What I’m most curious about is **where players are looking in the middle of a fight and how much else they can pay attention to**.
 
 ## What this series will cover
 
-I plan to explore commonly discussed cognitive principles and design concepts, including:
+I’d like to take questions like these one at a time, see what psychology can tell us, and try out those ideas in interface design.
 
 - How familiarity affects usability
 - The relationship between target size and distance
@@ -79,12 +65,6 @@ I plan to explore commonly discussed cognitive principles and design concepts, i
 - Response time and immersion
 - How complexity shifts between the system and the user
 - Aesthetics and perceived usability
-
-Each entry will introduce a concept, examine the reasoning behind it, and consider how it applies to actual interface decisions.
-
-UI/UX may look like a separate specialty reserved for designers, but its central concern is how people think and act. If we are making something for people to use, considering their experience is part of the work.
-
-This series is a starting point for working through those principles one by one.
 
 ## References
 

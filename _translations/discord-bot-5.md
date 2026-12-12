@@ -33,7 +33,7 @@ next:
 
 ## Making the bot easier to use
 
-Our bot has mostly received and returned text. Discord itself has a graphical interface, but the interaction with our bot is still rather plain. This entry looks at formatting output and providing input methods that do not require typing.
+So far, the bot’s replies have looked much like everyone else’s messages. Let’s make them easier to spot in a busy channel and add buttons and dropdown menus so we can give the keyboard a rest.
 
 ### 1. Send messages with embeds
 
@@ -41,7 +41,7 @@ You have probably seen Discord messages with text and images inside a bordered p
 
 ![1. Send messages with embeds — illustration](/assets/img/discord%20bot/5_1.png)
 
-Its box and colored edge can help distinguish bot output from ordinary chat. Rich embeds can contain text and images. Video metadata is not an arbitrary field bots can populate in the same way; use a file or link for ordinary video sharing.
+The colored border makes an embed easy to pick out in a busy chat. Bots can add text and images to an embed. To share a video, attach a file or send a link. Bots can’t set the video metadata directly.
 
 | Element | Purpose |
 | --- | --- |
@@ -313,7 +313,7 @@ Register the view with `bot.add_view()`. This example does so in `on_ready()`; a
 
 After stopping and restarting the bot, the nonpersistent menu fails while the registered persistent menu continues to work.
 
-The bot now has richer interaction, but the main file is becoming cluttered. Next we will separate features into Cogs.
+With all the buttons and menus in place, it’s getting harder to find anything in `bot.py`. Next time, I’ll use Cogs to split the file up by feature.
 
 ## Appendix
 

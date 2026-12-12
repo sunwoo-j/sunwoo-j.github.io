@@ -31,12 +31,12 @@ next:
 
 ## Event categories
 
-So far we have used only `on_ready()` and `on_message()`, but Discord exposes many other events. Let us look at how to find the right one for a feature.
+So far, we’ve used `on_ready()` and `on_message()`. Which event should we listen for if we want to welcome someone as soon as they join our guild?
 
 > Event handlers must be coroutines defined with `async def`.
 {: .prompt-warning}
 
-The following is an overview of the categories in the [`discord.py` event reference](https://discordpy.readthedocs.io/en/latest/api.html?#discord-api-events). Navigate to the relevant event to check its exact intent requirements; a category can contain events with different requirements.
+I’ve grouped the events below by category, following the [`discord.py` event reference](https://discordpy.readthedocs.io/en/latest/api.html?#discord-api-events). Two events in the same category can require different intents, so check the entry for the event you plan to use.
 
 | Category | Purpose | Related intents to check |
 | --- | --- | --- |

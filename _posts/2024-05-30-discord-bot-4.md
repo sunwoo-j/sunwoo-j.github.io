@@ -23,14 +23,14 @@ translation_url: /en/posts/discord-bot-4/
 
 ## Application Command
 
-**Application Command**는 디스코드 인터페이스에서 앱과 상호 작용을 할 수 있는 정식적인 방법들을 지칭한다. 디스코드에서는 세 가지로 Application Command를 구분 짓고 있다. 
+디스코드 채팅창에 `/`를 쳐서 봇에 명령을 내린 적이 있다면 이미 **Application Command**를 써 본 셈이다. 이번에는 채팅창과 우클릭 메뉴에서 실행할 수 있는 명령어 세 가지를 만들어 보자.
 
 > Application Command에 대한 자세한 내용은 [이곳](https://discord.com/developers/docs/tutorials/upgrading-to-application-commands)에서 볼 수 있다.
 {: .prompt-info}
 
 ![Application Command — 화면 예시](/assets/img/discord%20bot/4_1.png)
 
-세 종류의 Application Command를 표현한 이미지다. 왼쪽부터 **Slash Command**, **Message Command**, 그리고 **User Command**를 표현했다.
+왼쪽부터 **Slash Command**, **Message Command**, **User Command**다.
 
 - **Slash Command**<br>
 가장 흔히 사용하는 Application Command로, 채팅창에 빗금(/)을 이용해 명령어를 입력하거나 메시지 입력창 왼쪽의 <kbd>+</kbd> 버튼을 누르면 나오는 <kbd>앱 사용</kbd>으로 명령어를 선택할 수 있다.
@@ -90,7 +90,7 @@ async def joined(interaction: discord.Interaction, 멤버: discord.Member):
 
 <img src="/assets/img/discord bot/4_3.png" alt="수정 후 — 화면 예시" style="display: block; margin-left: auto; margin-right: auto; width: 60%;">
 
-Parameter에 대한 설명을 알려주는 것은 물론이고, `discord.Member` 객체를 type으로 지정하니 길드에 있는 멤버들 목록을 자동으로 띄워준다. 수정 전에 사용자명을 직접 한 글자씩 입력했던 것과 비교하면 굉장히 편리하다. 더불어 잘못된 값을 넣지 못하게 알아서 **exception handling**을 해준다.
+매개변수의 타입을 `discord.Member`로 지정하니 설명과 함께 길드 멤버 목록이 뜬다. 사용자명을 한 글자씩 입력하던 때보다 훨씬 편하다. 오타도 줄일 수 있지만, 선택한 멤버가 명령어의 조건에 맞는지는 코드에서 따로 확인해야 한다.
 
 ### 2. 명령어 Sync 해주기
 

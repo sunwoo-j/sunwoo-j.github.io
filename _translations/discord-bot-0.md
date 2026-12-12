@@ -38,7 +38,7 @@ If you have joined a reasonably large Discord server, you have probably seen unu
 
 *Bots connected to a League of Legends Discord server.*
 
-I run a small server and have added bots when I needed them. There are already [many bots](https://top.gg/) offering all sorts of features, but using them can still be frustrating. Sometimes one extra feature means adding another bot; sometimes none of them does exactly what I have in mind.
+I run a small server and have tried [quite a few bots](https://top.gg/). Sometimes I had to cobble several of them together to get one feature working. Other times I couldn’t find a bot that did what I had in mind.
 
 > If it does not exist, make it.
 
@@ -54,9 +54,7 @@ There are several ways to work with the Discord API, using languages and runtime
 > Automating a regular user account as a self-bot is [prohibited by Discord](https://support.discord.com/hc/en-us/articles/115002192352-Automated-User-Accounts-Self-Bots). Use a bot account and bot token.
 {: .prompt-warning}
 
-The eventual goal is one bot that provides the features my server needs. These are mostly things I have personally wanted while using Discord. The point is to encourage participation and **keep the community active**.
-
-I can group the features into **member management**, **entertainment**, and **utilities**. Member management covers warnings and bans. Entertainment includes games and a virtual economy. Utilities make everyday tasks easier, such as music playback or web searches.
+I’d like to put the things I’ve wanted for our server into one bot and give everyone a few more reasons to hang out together.
 
 | Category | Example features |
 | --- | --- |
@@ -64,11 +62,9 @@ I can group the features into **member management**, **entertainment**, and **ut
 | Entertainment | Virtual wagering, minigames, simulated investing |
 | Utilities | Music, text-to-speech, web search |
 
-Implementing all of this will take a while, so I will work through it step by step. Since the entertainment features will include a virtual economy, I should first build the member management system that will record users’ assets.
+I want people to be able to use virtual currency in minigames and a mock stock market. That means keeping track of who owns what, so I’ll start with member management. Music playback and web searches can wait until I feel like adding them.
 
-Member management and entertainment are connected, whereas the utilities can mostly operate independently. I do not need to decide their exact development order yet.
-
-I could assemble code from different places just to make something work, but I want to use this as a chance to learn API development properly. It will be a long journey.
+I could probably piece together enough code from around the web to get a bot running. I’d like to take this opportunity to learn how to use the Discord API myself.
 
 ## Development environment
 

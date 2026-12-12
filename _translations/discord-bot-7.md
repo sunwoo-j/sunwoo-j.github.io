@@ -32,21 +32,15 @@ next:
 > - Writing data
 > - Reading data back
 
-## Why a database matters
+## What happens to your balance when the bot restarts?
 
-A **database** gives the bot a structured way to store, retrieve, and manage information. This helps in several ways:
+I’d like to add minigames to the bot and give the winners prize money. If I keep everyone’s balance in a Python dictionary, though, the players lose their life savings every time I fix a bug and restart the bot. Who’d want to play that game?
 
-1. **Persistence.** Data held only in memory disappears when the process stops. A database can preserve user information and statistics across restarts.
-2. **Efficient management.** Structured records make it possible to retrieve the data we need without scanning an improvised collection of files.
-3. **Integrity and consistency.** Constraints and transactions help keep related changes consistent, including when several users interact with the bot.
-4. **Growth.** As the bot gains features, its data model can grow with it.
-5. **Richer features.** Rankings, statistics, and per-user settings benefit from queries and structured storage.
-
-Choosing and configuring storage carefully is an important part of making the bot reliable.
+We’ll store each player’s Discord user ID, registration time, and balance in a **database**. New players start with 10,000. We’ll also make sure nobody can claim that money twice by running the registration command again.
 
 ## Setting up SQLite
 
-**SQLite** is a lightweight **relational database management system**. It runs without a separate database server and stores a database in a file, making it convenient at this stage of the project. If workload and concurrency requirements later outgrow it, I will consider PostgreSQL.
+**SQLite** is a **relational database management system** that stores our data in a file. We can get started without setting up a separate database server. If the bot grows to the point where lots of people are writing to the database at once, I’ll consider switching to PostgreSQL.
 
 A spreadsheet file could also store information, but this project needs SQL queries and transactions. When inspecting or editing the SQLite file with another program, remember that simultaneous writes can encounter locking conflicts.
 
@@ -71,13 +65,11 @@ Use the [download page](https://sqlitebrowser.org/dl/) to choose an installer fo
 
 ![2. Install DB Browser for SQLite — illustration](/assets/img/discord%20bot/7_1.png)
 
-We could create a database through the graphical tool, but we will instead let the code create it when it does not yet exist.
+We could create the database here, but I’ll have the bot create it on its first run and use DB Browser to check the result.
 
 ## Working with the database
 
-Our first database will store player information for the bot’s features, such as experience and balances.
-
-Rather than automatically collecting every guild member’s information, the bot will record users who explicitly register. In this series, a **player** means a Discord user who has registered with the bot.
+To track experience points and balances, we only need records for people who choose to sign up. From here on, I’ll call anyone who runs the registration command and joins the game a **player**.
 
 ### 1. Create the database
 
@@ -434,7 +426,7 @@ Select a table and choose **Modify Table** from its context menu or the toolbar.
 
 The dialog lets you edit column names, types, primary-key settings, and defaults without manually writing the SQL. Avoid conflicting writes while the bot is using the database.
 
-We now have the basic operations needed for persistent storage. Future entries can build experience systems, games, a virtual economy, and per-guild configuration on top of this foundation.
+Now a player’s balance survives a bot restart. Trying to register again won’t earn them another 10,000, either. A natural next step would be to credit a player’s winnings after a minigame or save separate settings for each server.
 
 ## Appendix
 
