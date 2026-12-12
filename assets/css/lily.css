@@ -137,35 +137,53 @@ html{scrollbar-gutter:stable}
 .article-body[lang=ko] :is(p,li,figcaption){word-break:keep-all}
 .article-body figure{margin:32px 0}
 .article-body figure img{margin:0 auto 12px}
-.article-body figcaption,.portfolio-model figcaption{font-size:14px;color:var(--muted);line-height:1.7;word-break:keep-all}
+.article-body figcaption{font-size:14px;color:var(--muted);line-height:1.7;word-break:keep-all}
 .article-body .map-diagram{background:white}
 .portfolio-page{min-height:75vh}
-.game-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,46px);max-width:1220px;margin-top:28px}
-.game-work{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.game-still,.portfolio-model img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
-.game-work h3{font-size:clamp(24px,2.4vw,36px);line-height:1.15;letter-spacing:-.035em;margin-top:8px}
-.game-work p{font-size:16px;word-break:keep-all;line-height:1.8;color:#d7d5ce}
-.game-work .text-link{margin-top:auto;padding-top:10px;color:var(--orange);gap:14px;font-size:14px}
-.game-work .text-link:hover{color:var(--paper)}
-.portfolio-model{grid-column:span 6;margin:0 0 12px}
-.portfolio-model figcaption{margin-top:10px}
+.game-grid,.xr-grid,.portfolio-feature{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(22px,3vw,46px);
+  max-width:1220px;
+  margin-top:28px;
+}
+.game-work,.xr-grid article,.feature-copy{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:14px;
+}
+.game-still,.portfolio-feature img,.xr-images img,.portfolio-shot img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:6px;
+  border:1px solid var(--line);
+}
+.portfolio-item h3{font-size:clamp(24px,2.4vw,36px);line-height:1.25;letter-spacing:-.035em;margin-top:8px;word-break:keep-all}
+.game-work p,.xr-grid p,.feature-copy p{font-size:16px;word-break:keep-all;line-height:1.8;color:#d7d5ce}
+.portfolio-item .text-link{margin-top:auto;padding-top:10px;color:var(--orange);gap:14px;font-size:14px}
+.portfolio-item .text-link:hover{color:var(--paper)}
+.portfolio-feature{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center}
+.portfolio-feature figure,.portfolio-shot{margin:0}
+.xr-images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%}
+.xr-images img{aspect-ratio:16/9;object-fit:contain;background:#141412}
+.video-preview{display:block}
+.video-preview span[lang]{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:18px;font-weight:600}
+.video-preview:hover{color:var(--orange)}
+@media(max-width:900px){
+  .portfolio-feature{grid-template-columns:1fr}
+}
 @media(max-width:760px){
-  .game-grid{grid-template-columns:1fr;gap:48px}
-  .game-work p{font-size:15px}
-  .portfolio-model{grid-column:1 / -1}
+  .game-grid,.xr-grid{grid-template-columns:1fr;gap:48px}
+  .game-work p,.xr-grid p,.feature-copy p{font-size:15px}
 }
 .portfolio-list{margin-top:clamp(32px,6vw,72px);border-top:1px solid var(--line)}
 .portfolio-item{padding:clamp(28px,5vw,58px) 0;border-bottom:1px solid var(--line)}
 .portfolio-number{font-size:11px;color:var(--orange);margin-bottom:12px}
 .portfolio-item h2{font-size:clamp(24px,3.5vw,44px);margin-bottom:12px}
 .portfolio-description{max-width:720px;color:var(--muted);line-height:1.85;word-break:keep-all;margin-bottom:28px}
-.portfolio-gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start;gap:clamp(10px,1.6vw,20px);max-width:1140px}
-.portfolio-shot{margin:0;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:6px;background:#141412}
-.portfolio-shot--feature{grid-column:span 8}
-.portfolio-shot--wide{grid-column:span 7}
-.portfolio-shot--detail{grid-column:span 5}
-.portfolio-shot--compact{grid-column:span 4;max-width:360px}
-.portfolio-shot img{display:block;width:100%;height:auto}
+.portfolio-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.6vw,20px);max-width:1220px}
 .portfolio-tools{margin-top:clamp(48px,7vw,96px)}
 .tool-graph{
   --tool-size:clamp(49px,5.5vw,80px);
@@ -260,6 +278,5 @@ html{scrollbar-gutter:stable}
 }
 @media(max-width:600px){
   .portfolio-page .page-title{font-size:clamp(48px,16vw,100px)}
-  .portfolio-shot--feature{grid-column:1 / -1}
-  .portfolio-shot--wide,.portfolio-shot--detail,.portfolio-shot--compact{grid-column:span 6}
+  .portfolio-gallery{grid-template-columns:1fr}
 }
