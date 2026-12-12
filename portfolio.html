@@ -1,17 +1,37 @@
 ---
 layout: lily
 title: Portfolio — Sunwoo Jung
-description: VR, AR, Blender 작업물 모음.
+description: Hellbound와 Airship Control Room의 제작 과정과 데모, VR·AR 프로젝트, 3D 그래픽 작업을 소개합니다.
 permalink: /portfolio/
 ---
 <section class="section-pad portfolio-page" aria-labelledby="portfolio-title">
   <div class="section-kicker mono"><a href="{{ '/' | relative_url }}">{% include lily-arrow.html direction='left' %} <span data-i18n="backHome">홈으로</span></a></div>
   <h1 id="portfolio-title" class="page-title" lang="en">PORTFOLIO<span class="orange">.</span></h1>
   <div class="portfolio-list">
+    <section id="games" class="portfolio-item" aria-labelledby="portfolioGames">
+      <p class="portfolio-number mono">01 / GAMES</p>
+      <h2 id="portfolioGames" data-i18n="gamesTitle">게임 제작</h2>
+      <div class="game-grid">
+        <article class="game-work" aria-labelledby="hellbound">
+          <img class="game-still" src="{{ '/assets/img/portfolio/hellbound-descent.png' | relative_url }}" width="1152" height="648" alt="푸른 동굴에서 공중으로 돌진하는 Mali와 화면 위쪽의 시간 표시 사슬" data-i18n-alt="portfolioAltHellbound" decoding="async">
+          <h3 id="hellbound">Hellbound</h3>
+          <p data-i18n="hellboundIntro">팀원들과 Unity로 개발 중인 2D 액션 플랫포머입니다. 단테의 『신곡』 중 「지옥편」에서 모티브를 얻었습니다. 플레이어는 작은 양을 닮은 악마 Mali를 조작해 지옥을 한 층씩 내려갑니다.</p>
+          <p data-i18n="hellboundDetail">공중에서 공격하면 Mali의 궤적이 바뀝니다. 적을 향해 돌진할 때는 공격이 끝난 뒤 어느 발판에 닿을지도 생각해야 합니다. 남은 시간은 화면 위 사슬로 표시했습니다. 1분이 지날 때마다 고리가 하나씩 잠깁니다.</p>
+          <a class="text-link" href="https://mechuraki.itch.io/hellbound"><span data-i18n="hellboundItch">itch.io에서 Hellbound 보기</span> {% include lily-arrow.html direction='up-right' %}</a>
+        </article>
+        <article class="game-work" aria-labelledby="airship-control-room">
+          <img class="game-still" src="{{ '/assets/img/portfolio/airship-control-room.webp' | relative_url }}" width="1920" height="1080" alt="둥근 시계창으로 빛이 비치는 관제실과 벽을 따라 이어진 보일러 배관" data-i18n-alt="portfolioAltRoom" decoding="async">
+          <h3 id="airship-control-room">Airship Control Room</h3>
+          <p data-i18n="airshipIntro">언리얼 엔진으로 만든 1인칭 방 탈출 데모입니다. 창밖에는 비행선이 기다리고 있지만 출항 레버는 잠겨 있습니다. 1분 안에 보일러 압력을 낮추지 못하면 보일러가 터지고 다시 같은 1분이 시작됩니다.</p>
+          <p data-i18n="airshipDetail">편지에 적힌 단서와 창밖의 시곗바늘을 맞춰 보며 어떤 밸브를 돌릴지 알아내도록 퍼즐을 설계했습니다. 압력이 안정되면 레버 옆의 빨간불이 초록색으로 바뀝니다. 레버를 당기면 창 너머로 비행선이 떠나는 모습을 볼 수 있습니다.</p>
+          <a class="text-link" href="https://mechuraki.itch.io/airship-control-room"><span data-i18n="airshipItch">itch.io에서 Airship Control Room 보기</span> {% include lily-arrow.html direction='up-right' %}</a>
+        </article>
+      </div>
+    </section>
     <section class="portfolio-item" aria-labelledby="portfolioVR">
-      <p class="portfolio-number mono">01 / VR</p>
+      <p class="portfolio-number mono">02 / VR</p>
       <h2 id="portfolioVR" data-i18n="portfolioVR">VR 열전달 햅틱 글러브</h2>
-      <p class="portfolio-description" data-i18n="portfolioVRCopy">가상 물체의 온도를 손으로 느낄 수 있도록 글러브에 펠티어 소자를 사용했습니다. 펠티어 소자에 전류가 흐르면 한쪽 면의 열이 반대쪽으로 이동합니다. 이 원리로 손에 닿는 면의 온도를 바꿔 VR 속 물체의 따뜻함과 차가움을 전달했습니다.</p>
+      <p class="portfolio-description" data-i18n="portfolioVRCopy">VR에서 차가운 음료 캔을 쥐거나 불 가까이 손을 뻗으면 손에 닿는 온도도 달라집니다. 글러브에 펠티어 소자를 달아 가상 물체의 온도에 따라 피부에 닿는 면을 식히거나 데우도록 만들었습니다.</p>
       <div class="portfolio-gallery">
         <figure class="portfolio-shot portfolio-shot--feature">
           <img src="{{ '/assets/img/portfolio/vr-temperature.webp' | relative_url }}" width="936" height="529" alt="VR 장면에서 손과 음료 캔 옆에 표시된 온도" data-i18n-alt="portfolioAlt-vr-temperature" loading="lazy" decoding="async">
@@ -22,9 +42,9 @@ permalink: /portfolio/
       </div>
     </section>
     <section class="portfolio-item" aria-labelledby="portfolioAR">
-      <p class="portfolio-number mono">02 / AR</p>
+      <p class="portfolio-number mono">03 / AR</p>
       <h2 id="portfolioAR" data-i18n="portfolioAR">AR 구조물 부식 시각화</h2>
-      <p class="portfolio-description" data-i18n="portfolioARCopy">구조물에 부착한 센서 데이터로 계산한 부식 위험도를 Unity의 3D 모델에 표시했습니다. AR Foundation으로 모델을 실제 구조물에 맞춰 겹치고, 위험도에 따라 초록색에서 빨간색으로 표시했습니다. HoloLens에서 실시간으로 표시할 수 있도록 모델과 셰이더를 최적화했습니다.</p>
+      <p class="portfolio-description" data-i18n="portfolioARCopy">구조물에 부착한 센서의 측정값으로 부식 위험도를 계산했습니다. Unity에서 위험도가 낮은 곳은 초록색, 높은 곳은 빨간색으로 표시했습니다. AR Foundation으로 모델을 실제 구조물에 맞춰 겹치고, HoloLens에서 실시간으로 볼 수 있도록 모델과 셰이더를 최적화했습니다.</p>
       <div class="portfolio-gallery">
         <figure class="portfolio-shot portfolio-shot--compact">
           <img src="{{ '/assets/img/portfolio/ar-unity.webp' | relative_url }}" width="511" height="271" alt="Unity에서 확인한 구조물 시각화 모델" data-i18n-alt="portfolioAlt-ar-unity" loading="lazy" decoding="async">
@@ -34,11 +54,19 @@ permalink: /portfolio/
         </figure>
       </div>
     </section>
-    <section class="portfolio-item" aria-labelledby="portfolioBlender">
-      <p class="portfolio-number mono">03 / BLENDER</p>
-      <h2 id="portfolioBlender" data-i18n="portfolioBlender">Blender 3D 작업</h2>
-      <p class="portfolio-description" data-i18n="portfolioBlenderCopy">Blender로 실내 공간과 소품을 3D 모델링하고 렌더링했습니다.</p>
+    <section class="portfolio-item" aria-labelledby="portfolioGraphics">
+      <p class="portfolio-number mono">04 / 3D GRAPHICS</p>
+      <h2 id="portfolioGraphics" data-i18n="portfolioGraphics">3D 그래픽 작업</h2>
+      <p class="portfolio-description" data-i18n="portfolioGraphicsCopy">Airship Control Room에 등장하는 비행선과 시계, 그리고 Blender로 작업한 실내 공간과 캐릭터입니다.</p>
       <div class="portfolio-gallery">
+        <figure class="portfolio-model">
+          <img src="{{ '/assets/img/portfolio/airship.jpg' | relative_url }}" width="1600" height="900" alt="청록색 띠와 금속 장식, 하부 선실이 있는 비행선의 옆모습" data-i18n-alt="portfolioAltShip" loading="lazy" decoding="async">
+          <figcaption data-i18n="shipCaption">비행선이 선회할 때 기수가 향하는 방향과 두 프로펠러의 회전 속도를 따로 조절했습니다.</figcaption>
+        </figure>
+        <figure class="portfolio-model">
+          <img src="{{ '/assets/img/portfolio/observation-clock.webp' | relative_url }}" width="1920" height="1080" alt="푸른 하늘을 배경으로 로마 숫자와 서로 다른 색의 바늘이 보이는 시계창" data-i18n-alt="portfolioAltClock" loading="lazy" decoding="async">
+          <figcaption data-i18n="clockCaption">창밖의 시계는 퍼즐의 단서입니다. 바늘마다 색을 달리하고 초침이 움직일 때마다 시계 소리가 나도록 했습니다.</figcaption>
+        </figure>
         <figure class="portfolio-shot portfolio-shot--wide">
           <img src="{{ '/assets/img/portfolio/blender-library.webp' | relative_url }}" width="935" height="527" alt="높은 책장과 따뜻한 조명이 있는 3D 도서관" data-i18n-alt="portfolioAlt-blender-library" loading="lazy" decoding="async">
         </figure>

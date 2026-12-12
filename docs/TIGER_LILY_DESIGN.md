@@ -1,6 +1,6 @@
 # Tiger Lily personal website
 
-The existing Jekyll repository now has an independent portfolio homepage, a searchable journal, and matching article pages. Post permalinks and Markdown content are unchanged. The original Chirpy category/tag/archive pages remain available at their existing URLs. GitHub Pages builds and deploys the website when changes are pushed to master.
+The Jekyll site has a portfolio homepage, a searchable journal, and matching article pages. The original post, category, tag, and archive URLs remain available. GitHub Pages builds and deploys the website when changes are pushed to master.
 
 ## Design
 
@@ -8,7 +8,7 @@ The existing Jekyll repository now has an independent portfolio homepage, a sear
 - Oversized Barlow Condensed headings; Space Grotesk and Noto Sans KR body text.
 - Lando Norris reference: https://landonorris.com/ (large typography, vivid accent, editorial rhythm).
 - Hero artwork is a generated tiger lily, not an image taken from the reference website.
-- Delivery Simulator artwork is explicitly labeled a concept visual; it is not a gameplay screenshot.
+- The homepage features a Hellbound boss encounter and a Unity scene generated from OpenStreetMap data. The portfolio uses project screenshots and frames from the Airship Control Room demo.
 - Journal categories, dates, titles, and links come from `site.posts`.
 - Giscus retains the configured repository, category, and pathname mapping.
 - Motion can be disabled in the footer. System reduced-motion preferences take priority.
@@ -37,6 +37,6 @@ Final prompt:
 
 Unused Chirpy home/post layouts and their exclusive sharing, reading-time, related-post, post-navigation, and pagination fragments were removed. Existing category, tag, archive, and about routes still use Chirpy, so their templates, styles, scripts, and build dependencies remain. The uncompressed hero duplicate and local build log were removed; social previews use the same WebP as the homepage. Journal lists all posts, so legacy homepage pagination is disabled. The supplied logo source and Markdown drafts are retained for editing.
 
-## Mechureal devlog synchronization
+## Map development journal
 
-The Pages workflow checks out the public Mechureal repository and runs `python tools/sync_mechureal.py <mechureal-checkout>` before building. It runs daily and on personal-site pushes; published Korean Markdown devlogs and available English translations are mirrored with links to their originals. Drafts and future-dated posts are excluded. Images remain hosted on Mechureal. Run the same command locally (with PyYAML installed) after updating that checkout. MDX posts require conversion to Markdown before they can be mirrored.
+The four map articles are maintained in `_posts/` and `_translations/`, with local images in `assets/img/osm/`. Their original `mechureal-devlog-*` paths preserve existing links and comment threads. Edit both languages here. The Pages build uses the checked-in articles directly.

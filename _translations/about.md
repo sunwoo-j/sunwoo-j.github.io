@@ -1,25 +1,17 @@
 ---
 layout: lily-page
-title: About the Knowledge Storehouse
+title: About Sunwoo Jung
 lang: en
 permalink: /en/about/
 original_url: /about/
 ---
 
-## Welcome to the Knowledge Storehouse
+Hi, I’m Sunwoo Jung. I make games.
 
-This is a place to record what I study and build, the problems I encounter while developing games, and the lessons I learn along the way. I am gradually building a personal archive of knowledge that I can return to when I need it.
+My team and I are working on [Hellbound](https://mechuraki.itch.io/hellbound), a 2D action platformer inspired by Dante’s Divine Comedy. You guide a little demon down through hell. Part of the fun is figuring out where you’ll land after dashing toward an enemy.
 
-### Topics
+I also built [Airship Control Room](https://mechuraki.itch.io/airship-control-room), a first-person escape room in Unreal Engine where the same minute keeps repeating. My [portfolio]({{ '/portfolio/' | relative_url }}#games) has screenshots from both games, along with the airship and clock I made for the view outside the control room.
 
-- **GDC Notes** — The context, ideas, and development examples from GDC talks, considered in relation to game design and personal projects.
-- **Dev Journal** — Technical and design decisions while building Delivery Simulator in Unity. Areas of interest include real cities and geographic data, pathfinding, procedural environments, order systems, and game interfaces.
-- **Game Design** — Mechanics, player choice, rewards and motivation, and the relationships between levels and systems, explored through games and examples.
-- **UI/UX** — Interfaces and player experience through cognitive psychology, usability, and information design.
-- **Tech Notes** — Programming concepts, tools, and techniques encountered during projects and learning.
-
-### Author
-
-Sunwoo Jung (정선우)
+I like seeing how much of a real neighborhood I can recreate from a map. My [development journal]({{ '/journal/' | relative_url }}?topic=Dev%20Journal) follows the streets and buildings around Suwon City Hall from OpenStreetMap into Unity. I also [write]({{ '/journal/' | relative_url }}) about game design, interfaces, and what I learned building a Discord bot.
 
 [Email](mailto:jung.snw@gmail.com) · [GitHub](https://github.com/sunwoo-j) · [LinkedIn](https://www.linkedin.com/in/sunwoojung)
