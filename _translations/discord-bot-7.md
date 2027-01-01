@@ -27,10 +27,7 @@ next:
   url: /en/posts/ui-ux-0/
   title: The Psychology of UI/UX — 0. Why Interfaces Need to Understand People
 ---
-> In this entry
-> - Creating a SQLite database
-> - Writing data
-> - Reading data back
+{% include lily-toc.html %}
 
 ## What happens to your balance when the bot restarts?
 

@@ -16,11 +16,7 @@ english_title: Discord Bot DIY — 1. Creating a Discord Bot
 english_description: Create a bot, connect it to Discord, and respond to messages with Python.
 translation_url: /en/posts/discord-bot-1/
 ---
-> 이 글에서 다루는 내용
-> - 디스코드 봇을 생성하는 방법
-> - 테스트용 서버에 봇 추가하기
-> - Python으로 개발 설정하기
-> - 봇이 채팅에 응답하게 하기
+{% include lily-toc.html %}
 
 ## 봇 생성하기
 

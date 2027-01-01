@@ -24,10 +24,7 @@ next:
   url: /en/posts/discord-bot-4/
   title: Discord Bot DIY — 4. Application Commands
 ---
-> In this entry
-> - Understanding event categories
-> - Sending welcome DMs to new members
-> - Using guild and channel IDs
+{% include lily-toc.html %}
 
 ## Event categories
 

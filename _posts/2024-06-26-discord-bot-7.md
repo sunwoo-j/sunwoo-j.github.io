@@ -19,10 +19,7 @@ english_title: Discord Bot DIY — 7. Building a SQLite Database
 english_description: Store and retrieve player data with Python and SQLite.
 translation_url: /en/posts/discord-bot-7/
 ---
-> 이 글에서 다루는 내용
-> - SQLite로 새 데이터베이스 생성하기
-> - 데이터베이스에 정보 기록하기
-> - 데이터베이스에서 정보 불러오기
+{% include lily-toc.html %}
 
 ## 봇을 껐다 켜면 잔액은 어떻게 될까?
 

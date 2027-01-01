@@ -16,10 +16,7 @@ english_title: Discord Bot DIY — 4. Application Commands
 english_description: Build slash commands and user and message context menus.
 translation_url: /en/posts/discord-bot-4/
 ---
-> 이 글에서 다루는 내용
-> - Application Command 이해하기
-> - Slash Command 설정하기
-> - 텍스트 입력이 아닌 Context Menu로 기능 구동하기
+{% include lily-toc.html %}
 
 ## Application Command
 

@@ -24,14 +24,9 @@ next:
   url: /en/posts/unity-0/
   title: Unity — 0. A Complete Beginner’s Installation Guide
 ---
-> In this entry
-> - What UI and UX mean
-> - Why interface design deserves attention
-> - Topics for this series
+You’re down to your last few hit points. You open your inventory, switch to the consumables tab, find the red bottle, and double-click. Too late. Your character is dead, with twenty healing potions still in the bag.
 
 ## What are UI and UX?
-
-You’re down to your last few hit points. You open your inventory, switch to the consumables tab, find the red bottle, and double-click. Too late. Your character is dead, with twenty healing potions still in the bag.
 
 The inventory menu, the tabs, and the potion icon are all part of the **user interface (UI)**. The interface is how you give a system instructions and get feedback. Voice commands and controller vibrations count, too.
 

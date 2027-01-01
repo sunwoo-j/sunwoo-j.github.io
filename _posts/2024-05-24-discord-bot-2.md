@@ -16,10 +16,7 @@ english_title: Discord Bot DIY — 2. Basic Commands
 english_description: Create commands, convert parameters, and handle errors with discord.py.
 translation_url: /en/posts/discord-bot-2/
 ---
-> 이 글에서 다루는 내용
-> - `Client`에서 `Bot`으로 전환하기
-> - `Command`를 활용해 명령어 생성하기
-> - 간단한 error handling 설정하기
+{% include lily-toc.html %}
 
 ## Bot과 확장 라이브러리
 

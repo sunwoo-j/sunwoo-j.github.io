@@ -22,15 +22,11 @@ next:
   url: /en/posts/meaningful-choice-gdc-2014/
   title: Do More Options Make a Better Game? Designing Meaningful Choices
 ---
-> In this entry
-> - What Unity is
-> - Installing Unity Hub
-> - Creating an account
-> - Installing the Unity Editor
+{% include lily-toc.html %}
 
 ## What is Unity?
 
-If you’ve looked into making games, you’ve probably come across **Unity**. You might even recognize the logo from the opening screen of a game you’ve played.
+You might recognize the **Unity** logo below from the opening screen of a game you’ve played.
 
 ![What is Unity? — illustration](/assets/img/unity/0_0.png)
 

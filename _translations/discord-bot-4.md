@@ -24,10 +24,7 @@ next:
   url: /en/posts/discord-bot-5/
   title: Discord Bot DIY — 5. Embeds, Buttons, and Select Menus
 ---
-> In this entry
-> - Understanding application commands
-> - Setting up slash commands
-> - Using context menus instead of typed commands
+{% include lily-toc.html %}
 
 ## Application commands
 

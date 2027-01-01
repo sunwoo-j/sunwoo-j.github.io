@@ -17,13 +17,9 @@ english_title: Discord Bot DIY — 0. Concepts and a Development Plan
 english_description: What Discord bots do and how I plan to build one.
 translation_url: /en/posts/discord-bot-0/
 ---
-> 이 글에서 다루는 내용
-> - 디스코드 봇이란 무엇인가
-> - 디스코드 봇 개발 계획
-
 ## 들어가며
 
-어느샌가 친구들과 얘기할 때는 으레 [**디스코드(Discord)**](https://discord.com/)부터 켜게 됐다. 채팅이나 음성 통화야 다른 곳에서도 할 수 있는데, 굳이 디스코드를 고집하는 이유가 뭘까? 내 경우엔 **봇(Bot)**을 붙여서 서버에 필요한 기능을 마음대로 추가할 수 있다는 점이 크다.
+친구들과 얘기할 때는 [**디스코드(Discord)**](https://discord.com/)부터 켜는 게 습관이 됐다. 특히 마음에 드는 건 **봇(Bot)**을 붙여 우리 서버에 필요한 기능을 직접 추가할 수 있다는 점이다.
 
 ## 디스코드 봇이란?
 

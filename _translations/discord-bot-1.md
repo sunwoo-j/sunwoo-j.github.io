@@ -24,11 +24,7 @@ next:
   url: /en/posts/discord-bot-2/
   title: Discord Bot DIY — 2. Basic Commands
 ---
-> In this entry
-> - Creating a Discord bot
-> - Adding it to a test server
-> - Setting up Python
-> - Making the bot respond to messages
+{% include lily-toc.html %}
 
 ## Creating a bot
 

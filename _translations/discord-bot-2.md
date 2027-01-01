@@ -24,10 +24,7 @@ next:
   url: /en/posts/discord-bot-3/
   title: Discord Bot DIY — 3. Welcoming New Members
 ---
-> In this entry
-> - Moving from `Client` to `Bot`
-> - Creating commands
-> - Basic error handling
+{% include lily-toc.html %}
 
 ## Bot and the commands extension
 

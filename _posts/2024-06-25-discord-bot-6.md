@@ -17,10 +17,7 @@ english_title: Discord Bot DIY — 6. Modular Code and Live Updates
 english_description: Organize features with Cogs and update extensions without restarting.
 translation_url: /en/posts/discord-bot-6/
 ---
-> 이 글에서 다루는 내용
-> - 카테고리별로 파일 만들어서 관리하기
-> - 메인 파일에 생성한 Cog들 불러오기
-> - 봇 재시작 없이 새로운 기능 추가하기
+{% include lily-toc.html %}
 
 ## Cog와 모듈화
 

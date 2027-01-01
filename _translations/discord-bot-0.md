@@ -22,13 +22,9 @@ next:
   url: /en/posts/discord-bot-1/
   title: Discord Bot DIY — 1. Creating a Discord Bot
 ---
-> In this entry
-> - What is a Discord bot?
-> - Planning the bot
-
 ## Getting started
 
-At some point, [Discord](https://discord.com/) became part of everyday life for me and the people around me. It is a place to talk with friends and people who share our interests. Plenty of other platforms offer text and voice chat, though. What keeps me using Discord is its **extensibility**, and **bots** are a big part of that.
+When I want to talk to my friends, [Discord](https://discord.com/) is the first app I open. What I like about Discord is that I can use **bots** to add the features we want on our server.
 
 ## What is a Discord bot?
 

@@ -25,10 +25,7 @@ next:
   url: /en/posts/discord-bot-7/
   title: Discord Bot DIY — 7. Building a SQLite Database
 ---
-> In this entry
-> - Organizing features into separate files
-> - Loading Cogs from the main module
-> - Adding and updating features without restarting the bot
+{% include lily-toc.html %}
 
 ## Cogs and modularity
 

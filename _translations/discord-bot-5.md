@@ -25,11 +25,7 @@ next:
   url: /en/posts/discord-bot-6/
   title: Discord Bot DIY — 6. Modular Code and Live Updates
 ---
-> In this entry
-> - Formatting messages with embeds
-> - Receiving input through buttons and select menus
-> - Disabling components after a timeout
-> - Creating persistent views
+{% include lily-toc.html %}
 
 ## Making the bot easier to use
 

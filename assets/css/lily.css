@@ -162,6 +162,16 @@ html{scrollbar-gutter:stable}
 .review-list{margin-top:clamp(32px,6vw,72px)}
 
 .article-body[lang=ko] :is(p,li,figcaption){word-break:keep-all}
+.article-toc{border-bottom:1px solid var(--line);font-size:15px}
+.article-toc summary{cursor:pointer;padding:12px 0;font-weight:600}
+.article-toc summary::marker{color:var(--orange)}
+.article-toc summary:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+.article-toc ul{list-style:none;padding-left:0;margin:0 0 1em}
+.article-toc ul ul{padding-left:1.25em;margin:.2em 0 .6em}
+.article-toc a{color:var(--paper);text-decoration:none}
+.article-toc ul ul a{color:var(--muted)}
+.article-toc a:is(:hover,:focus-visible){color:var(--orange);text-decoration:underline}
+.article-toc + h2{margin-top:1.25em}
 .article-body figure{margin:32px 0}
 .article-body figure img{margin:0 auto 12px}
 .article-body figcaption{font-size:14px;color:var(--muted);line-height:1.7;word-break:keep-all}

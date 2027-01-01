@@ -16,10 +16,7 @@ english_title: Discord Bot DIY — 3. Welcoming New Members
 english_description: Use member events, guild IDs, and channel IDs to send welcome messages.
 translation_url: /en/posts/discord-bot-3/
 ---
-> 이 글에서 다루는 내용
-> - 이벤트 종류 이해하기
-> - 새로운 멤버가 들어올 때 환영 DM 보내기
-> - 길드 ID와 채널 ID 활용하기 
+{% include lily-toc.html %}
 
 ## 이벤트 카테고리
 

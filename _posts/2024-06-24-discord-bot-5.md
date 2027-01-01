@@ -17,11 +17,7 @@ english_title: Discord Bot DIY — 5. Embeds, Buttons, and Select Menus
 english_description: Format messages and build interactive and persistent views.
 translation_url: /en/posts/discord-bot-5/
 ---
-> 이 글에서 다루는 내용
-> - Embed 활용해서 메시지 출력하기
-> - 버튼과 드롭다운 메뉴로 입력값 받기
-> - 시간이 지나면 버튼 비활성화하기
-> - 봇을 다시 켜도 작동하는 메뉴 만들기
+{% include lily-toc.html %}
 
 ## 봇의 사용성 높이기
 
