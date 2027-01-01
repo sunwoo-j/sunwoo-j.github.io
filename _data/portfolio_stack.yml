@@ -52,6 +52,7 @@
   name: 문서
   color: '#edabaf'
   tools:
-    - { icon: word, name: Microsoft Word, color: '#273b77', x: 50, y: 17 }
-    - { icon: excel, name: Microsoft Excel, color: '#1b573d', x: 75, y: 73 }
-    - { icon: powerpoint, name: Microsoft PowerPoint, color: '#753426', x: 25, y: 73 }
+    - { icon: word, name: Microsoft Word, color: '#273b77', x: 25, y: 26 }
+    - { icon: excel, name: Microsoft Excel, color: '#1b573d', x: 75, y: 26 }
+    - { icon: powerpoint, name: Microsoft PowerPoint, color: '#753426', x: 25, y: 74 }
+    - { icon: notion, name: Notion, color: '#d3cdc2', x: 75, y: 74 }
