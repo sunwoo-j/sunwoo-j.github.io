@@ -37,9 +37,11 @@
     <a href="{{ '/' | relative_url }}" class="brand" data-tab-link aria-label="Sunwoo Jung 홈" data-i18n-aria-label="homeLabel"><span class="brand-mark" aria-hidden="true">{% include lily-symbol.html %}</span><span>SUNWOO<br>JUNG<span class="orange">.</span></span></a>
     <div class="header-actions">
       <nav id="main-nav" aria-label="메인 메뉴" data-i18n-aria-label="navLabel">
-        <a href="{{ '/journal/' | relative_url }}" data-tab-link{% if page.url == '/journal/' %} aria-current="page"{% endif %}><span data-i18n="navJournal">기록 <span>01</span></span></a>
-        <a href="{{ '/game-reviews/' | relative_url }}" data-tab-link{% if page.url == '/game-reviews/' %} aria-current="page"{% endif %}><span data-i18n="navGameReviews">게임 리뷰 <span>02</span></span></a>
-        <a href="{{ '/portfolio/' | relative_url }}" data-tab-link{% if page.url == '/portfolio/' %} aria-current="page"{% endif %}><span data-i18n="navPortfolio">포트폴리오 <span>03</span></span></a>
+        <a href="{{ '/journal/' | relative_url }}" data-tab-link{% if page.url == '/journal/' %} aria-current="page"{% endif %}><span data-i18n="navJournal">기록</span></a>
+        {% if site.categories['Game Review'].size > 0 %}
+        <a href="{{ '/game-reviews/' | relative_url }}" data-tab-link{% if page.url == '/game-reviews/' %} aria-current="page"{% endif %}><span data-i18n="navGameReviews">게임 리뷰</span></a>
+        {% endif %}
+        <a href="{{ '/portfolio/' | relative_url }}" data-tab-link{% if page.url == '/portfolio/' %} aria-current="page"{% endif %}><span data-i18n="navPortfolio">포트폴리오</span></a>
         <a class="nav-contact" href="{{ '/' | relative_url }}#contact"><span data-i18n="hello">문의</span> <span aria-hidden="true">{% include lily-arrow.html direction='up-right' %}</span></a>
       </nav>
       {% include language-switch.html %}

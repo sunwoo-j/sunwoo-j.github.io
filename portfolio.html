@@ -6,17 +6,16 @@ permalink: /portfolio/
 ---
 <section class="section-pad portfolio-page" aria-labelledby="portfolio-title">
   <div class="section-kicker mono"><a href="{{ '/' | relative_url }}">{% include lily-arrow.html direction='left' %} <span data-i18n="backHome">홈으로</span></a></div>
-  <h1 id="portfolio-title" class="page-title" lang="en">PORTFOLIO<span class="orange">.</span></h1>
+  <h1 id="portfolio-title" class="page-title" lang="en">PORTFOLIO</h1>
   <div class="portfolio-list">
     <section id="games" class="portfolio-item" aria-labelledby="portfolioGames">
-      <p class="portfolio-number mono">01 / GAMES</p>
       <h2 id="portfolioGames" data-i18n="gamesTitle">게임 제작</h2>
       <div class="game-grid">
         <article class="game-work" aria-labelledby="hellbound">
           <img class="game-still" src="{{ '/assets/img/portfolio/hellbound-descent.png' | relative_url }}" width="1152" height="648" alt="푸른 동굴에서 공중으로 돌진하는 Mali와 화면 위쪽의 시간 표시 사슬" data-i18n-alt="portfolioAltHellbound" decoding="async">
           <h3 id="hellbound">Hellbound</h3>
           <p data-i18n="hellboundIntro">단테의 『신곡』 중 「지옥편」에서 영감을 얻어 팀원들과 Unity로 개발 중인 2D 액션 플랫포머입니다. 작은 양을 닮은 악마 Mali가 지옥 깊은 곳으로 내려가는 여정을 그렸습니다.</p>
-          <p data-i18n="hellboundDetail">플레이어는 제한 시간 안에 지옥의 각 층을 통과하며 길을 가로막는 적과 보스에 맞섭니다. 공격과 이동이 자연스럽게 이어지도록 설계해, 적을 향해 돌진하거나 공격을 튕겨 내면서 다음 발판으로 건너갈 수 있습니다.</p>
+          <p data-i18n="hellboundDetail">적과 보스를 상대하며 제한 시간 안에 지옥의 각 층을 통과해야 합니다. 적에게 돌진하거나 공격을 튕겨 내면 다음 발판까지 건너갈 수 있어 착지할 곳을 미리 살펴야 합니다.</p>
           <a class="text-link" href="https://mechuraki.itch.io/hellbound"><span data-i18n="hellboundItch">itch.io에서 Hellbound 보기</span> {% include lily-arrow.html direction='up-right' %}</a>
         </article>
         <article class="game-work" aria-labelledby="airship-control-room">
@@ -29,7 +28,6 @@ permalink: /portfolio/
       </div>
     </section>
     <section id="osm" class="portfolio-item" aria-labelledby="portfolioMap">
-      <p class="portfolio-number mono">02 / MAP GENERATION</p>
       <h2 id="portfolioMap" data-i18n="portfolioMap">OSM 기반 맵 제작 시스템</h2>
       <div class="portfolio-feature">
         <figure>
@@ -44,7 +42,6 @@ permalink: /portfolio/
       </div>
     </section>
     <section id="xr" class="portfolio-item" aria-labelledby="portfolioXR">
-      <p class="portfolio-number mono">03 / XR</p>
       <h2 id="portfolioXR" lang="en">VR &amp; AR</h2>
       <div class="xr-grid">
         <article aria-labelledby="portfolioVR">
@@ -66,7 +63,6 @@ permalink: /portfolio/
       </div>
     </section>
     <section class="portfolio-item" aria-labelledby="portfolioGraphics">
-      <p class="portfolio-number mono">04 / 3D GRAPHICS</p>
       <h2 id="portfolioGraphics" data-i18n="portfolioGraphics">3D 그래픽 작업</h2>
       <p class="portfolio-description" data-i18n="portfolioGraphicsCopy">Blender를 활용한 소품, 캐릭터, 실내 공간의 3D 모델링과 재질, 조명, 리깅 작업입니다.</p>
       <div class="portfolio-gallery">
@@ -91,7 +87,6 @@ permalink: /portfolio/
       </div>
     </section>
     <section id="video" class="portfolio-item" aria-labelledby="portfolioVideo">
-      <p class="portfolio-number mono">05 / VIDEO</p>
       <h2 id="portfolioVideo" data-i18n="portfolioVideo">영상 제작</h2>
       <div class="portfolio-feature">
         <a class="video-preview" href="https://www.youtube.com/watch?v=dSwY5UYMJVg" aria-label="YouTube에서 ‘Une vie à t’aimer’ 가사 영상 보기" data-i18n-aria-label="videoLabel">
@@ -106,7 +101,7 @@ permalink: /portfolio/
     </section>
   </div>
   <section class="portfolio-tools" aria-labelledby="portfolio-tools-title">
-    <div class="section-heading"><h2 id="portfolio-tools-title" lang="en">TOOLS<span class="orange">.</span></h2></div>
+    <div class="section-heading"><h2 id="portfolio-tools-title" lang="en">TOOLS</h2></div>
     <div class="tool-graph">
       <svg class="tool-edges" aria-hidden="true">
         {% for group in site.data.portfolio_stack %}
